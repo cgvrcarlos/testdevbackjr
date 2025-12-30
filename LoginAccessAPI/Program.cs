@@ -15,6 +15,7 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 // Registrar servicios
 builder.Services.AddScoped<ILoginService, LoginService>();
+builder.Services.AddScoped<ICsvExportService, CsvExportService>();
 
 // Configurar controllers
 builder.Services.AddControllers();
